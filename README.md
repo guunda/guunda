@@ -14,7 +14,7 @@
 ## 👨‍💻 About Me
 
 ```yaml
-Name: Akhilesh
+Name: Thommandru Uma Venkata Akhilesh
 Education: B.Tech Computer Science Engineering
 Background: Diploma in Electrical & Electronics Engineering
 Interests:
