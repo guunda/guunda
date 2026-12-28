@@ -1,122 +1,156 @@
 
-<!-- Futuristic GitHub Profile README -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B3D91,100:7B2FF7&height=220&section=header&text=AKHILESH&fontSize=65&fontColor=00FFFF&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20AI%20Enthusiast%20%7C%20Tech%20Explorer&descSize=18&descAlignY=58" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,40:101B45,100:6C2BD9&text=AKHILESH&fontColor=00F5FF&fontSize=75&fontAlignY=45&animation=twinkling&stroke=00F5FF&strokeWidth=1"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=22&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&lines=Building+the+Future+with+Code;Exploring+AI+%26+Intelligent+Systems;Java+%7C+Web+Development+%7C+AI;Turning+Ideas+into+Real+Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=SOFTWARE+DEVELOPER+IN+PROGRESS;AI+%26+TECHNOLOGY+ENTHUSIAST;BUILDING+IDEAS+INTO+REALITY;WELCOME+TO+MY+DIGITAL+UNIVERSE" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00F5FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-8A2BE2?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/LOCATION-INDIA-00F5FF?style=for-the-badge&labelColor=050816"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<h2 align="center">◈ SYSTEM PROFILE ◈</h2>
 
-```yaml
-Name: Thommandru Uma Venkata Akhilesh
-Education: B.Tech Computer Science Engineering
-Background: Diploma in Electrical & Electronics Engineering
-Interests:
-  - Software Development
-  - Artificial Intelligence
-  - Web Development
-  - Open Source
-  - Building Innovative Projects
-
-Current Focus: Building real-world applications
-Goal: Become a skilled Software Engineer
+```text
+> INITIALIZING DEVELOPER PROFILE...
+> USER: AKHILESH
+> EDUCATION: B.TECH COMPUTER SCIENCE ENGINEERING
+> BACKGROUND: DIPLOMA IN ELECTRICAL & ELECTRONICS
+> INTERESTS: SOFTWARE | AI | WEB | OPEN SOURCE
+> MISSION: BUILD. INNOVATE. EVOLVE.
+> SYSTEM STATUS: CONTINUOUSLY LEARNING...
 ```
 
-- 🚀 Passionate about building technology that solves real-world problems.
-- 🤖 Exploring AI-powered applications and intelligent systems.
-- 💻 Developing projects using Java and modern web technologies.
-- 🌱 Continuously learning, experimenting, and contributing to open source.
-- ⚡ Believe in turning innovative ideas into impactful products.
+<h2 align="center">◈ ABOUT ME ◈</h2>
+
+- 👨‍💻 Computer Science Engineering student.
+- 🤖 Interested in Artificial Intelligence and intelligent systems.
+- 🚀 Building practical applications and exploring new technologies.
+- 🌐 Interested in web development and software engineering.
+- 🔥 Open-source contributor and hackathon enthusiast.
+- 🎯 Working towards becoming a skilled software engineer.
 
 ---
 
-## ⚡ Tech Stack
+<h2 align="center">◈ TECH ARSENAL ◈</h2>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,html,css,python,git,github,vscode,mysql&theme=dark" />
+### PROGRAMMING & DEVELOPMENT
 
-</div>
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css,mysql&theme=dark" />
 
-### Exploring
-<div align="center">
+### TOOLS & ENVIRONMENT
 
-`Artificial Intelligence` `Machine Learning` `SAP ABAP` `Cloud Computing`
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-### ⚖️ JustiGo
-AI-powered legal awareness platform that helps citizens understand legal issues, explore possible procedures, and discover their next steps.
-
-**Tech:** HTML, CSS, JavaScript, AI
-
-### 🧠 HumanCentric AI — KUBERA
-An AI voice memory companion designed to help students remember their daily activities, assignments, ideas, goals, and learning journey.
-
-**Tech:** AI, Voice Agents, Web Development
-
-### 🗳️ Smart Digital Voting System
-A digital voting project focused on improving the voting experience through technology.
-
-**Tech:** Computer Science Project
-
----
-
-## 🏆 Achievements & Certifications
-
-- 🥇 Hacktoberfest 2026 Contributor
-- ☁️ Google Cloud Arcade Participant
-- 🔥 SAP ABAP Back-End Developer – ABAP Cloud
-- 🎓 Cognizant Web Development Internship
-- 📊 NASSCOM Exploratory Data Analysis Certification
-- 🌐 Google Cloud Arcade Swag Winner (2025)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00FFFF&icon_color=7B2FF7" height="170"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=050816&ring=00FFFF&fire=7B2FF7&currStreakLabel=00FFFF" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00FFFF" height="150"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma&theme=dark" />
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
+<h2 align="center">◈ FEATURED PROJECTS ◈</h2>
+
+<table>
+<tr>
+<td width="50%">
+
+### ⚖️ JUSTIGO
+
+AI-powered legal awareness platform that helps people understand legal issues, procedures and possible next steps.
+
+**Focus:** AI · Legal Technology · Web Development
+
+</td>
+<td width="50%">
+
+### 🧠 HUMAN CENTRIC AI
+
+KUBERA – an AI voice memory companion designed to help students remember activities, ideas, assignments and goals.
+
+**Focus:** AI · Voice Agents · Memory
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🗳️ SMART DIGITAL VOTING
+
+A digital voting system developed as an academic project.
+
+**Focus:** Software Development
+
+</td>
+<td width="50%">
+
+### 🌐 PERSONAL PORTFOLIO
+
+A creative digital space to showcase development work, skills and achievements.
+
+**Focus:** Frontend · Creative Development
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">◈ GITHUB ANALYTICS ◈</h2>
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/[YOUR_LINKEDIN](https://www.linkedin.com/in/thommandru-uma-venkata-akhilesh-538424359?utm_source=share_via&utm_content=profile&utm_medium=member_android)/">
-<img src="https://img.shields.io/badge/LinkedIn-00FFFF?style=for-the-badge&logo=linkedin&logoColor=050816"/>
-</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=guunda&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8A2BE2&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guunda&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=FFFFFF"/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=guunda&theme=tokyonight&hide_border=true&background=050816&ring=00F5FF&fire=8A2BE2&currStreakLabel=00F5FF"/>
+
+</div>
+
+---
+
+<h2 align="center">◈ ACHIEVEMENTS & CERTIFICATIONS ◈</h2>
+
+<div align="center">
+
+| Achievement | Recognition |
+|:---|:---|
+| SAP ABAP | Back-End Developer – ABAP Cloud |
+| Google Cloud Arcade | 2025 Swag Winner |
+| Hacktoberfest 2026 | Open Source Contributor |
+| Cognizant | Web Development Internship |
+| NASSCOM | Exploratory Data Analysis |
+| Google Cloud Arcade | 2026 Participant |
+
+</div>
+
+---
+
+<h2 align="center">◈ CONNECT WITH ME ◈</h2>
+
+<div align="center">
 
 <a href="https://github.com/guunda">
-<img src="https://img.shields.io/badge/GitHub-7B2FF7?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-050816?style=for-the-badge&logo=github&logoColor=00F5FF"/>
+</a>
+
+<!-- Replace with your actual LinkedIn URL -->
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LINKEDIN-050816?style=for-the-badge&logo=linkedin&logoColor=00F5FF"/>
 </a>
 
 </div>
 
----
-
 <div align="center">
 
-### 💫 Code. Innovate. Evolve.
+### `> END OF TRANSMISSION_`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:0B3D91,100:050816&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C2BD9,50:101B45,100:050816&height=130&section=footer&animation=twinkling"/>
 
 </div>
