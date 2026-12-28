@@ -19,13 +19,23 @@
 
 ```text
 > INITIALIZING DEVELOPER PROFILE...
-> USER: AKHILESH
+> USER:Thommandru Uma Venkata Akhilesh
 > EDUCATION: B.TECH COMPUTER SCIENCE ENGINEERING
 > BACKGROUND: DIPLOMA IN ELECTRICAL & ELECTRONICS
 > INTERESTS: SOFTWARE | AI | WEB | OPEN SOURCE
 > MISSION: BUILD. INNOVATE. EVOLVE.
 > SYSTEM STATUS: CONTINUOUSLY LEARNING...
 ```
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/guunda/guunda/main/assets/github-banner.png" width="100%" alt="Akhilesh Cyberpunk Developer Banner"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+universe;Building+the+future+with+AI;Code.+Create.+Innovate.+Evolve." />
+
+</div>
 
 <h2 align="center">◈ ABOUT ME ◈</h2>
 
